@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+  <parameter name="url" value="https://www.ebay.com/"></parameter>
+  <parameter name="firstname1n" value="sidarthshyam"></parameter>
+  <parameter name="lastname1l" value="R"></parameter>
+  <parameter name="enteremail" value="sidharth1993@gmail.com"></parameter>
+  <parameter name="enterpassword" value="Sarth@445567510"></parameter>
+  <parameter name="enterphonenumber" value="9566821023"></parameter>
+  <parameter name="enteraddress" value="thiruthnai  pillanj"></parameter>
+  <parameter name="entercity" value="thiruvallur"></parameter>
+  <parameter name="enterzip" value="699231"></parameter>
+  <parameter name="enterpasswordagain" value="Padmara@445567510"></parameter>
+  <parameter name="enterinputtext" value="iphone13"></parameter>
+    <classes>
+      <class name="Project.site"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

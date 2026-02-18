@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <parameter name="entercity" value="thiruvallur"/>
+    <parameter name="enterzip" value="699231"/>
+    <parameter name="enteraddress" value="thiruthnai  pillanj"/>
+    <parameter name="enterpasswordagain" value="Padmara@445567510"/>
+    <parameter name="enterpassword" value="Sarth@445567510"/>
+    <parameter name="enterinputtext" value="iphone13"/>
+    <parameter name="firstname1n" value="sidarthshyam"/>
+    <parameter name="enteremail" value="sidharth1993@gmail.com"/>
+    <parameter name="url" value="https://www.ebay.com/"/>
+    <parameter name="lastname1l" value="R"/>
+    <parameter name="enterphonenumber" value="9566821023"/>
+    <classes>
+      <class name="Project.site">
+        <methods>
+          <include name="dashboard"/>
+          <include name="categorys" invocation-numbers="0"/>
+          <include name="accountsetting" invocation-numbers="0"/>
+          <include name="filling" invocation-numbers="0"/>
+          <include name="browers"/>
+          <include name="phonenumber" invocation-numbers="0"/>
+        </methods>
+      </class> <!-- Project.site -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
